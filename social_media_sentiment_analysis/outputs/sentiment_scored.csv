@@ -1,0 +1,11 @@
+post_id,date,platform,region,topic,text,clean_text,sentiment_score,sentiment_label,emotion,day
+1,2026-01-02,Twitter,US,Product,Love the new app update. Super smooth and fast!,love the new app update super smooth and fast,0.6666666666666666,positive,joy,2026-01-02
+2,2026-01-02,Yelp,US,Food,Service was slow and the food was cold.,service was slow and the food was cold,-0.5,negative,anger,2026-01-02
+3,2026-01-03,Twitter,IN,Customer Support,"Support team solved my issue quickly, very helpful.",support team solved my issue quickly very helpful,0.5,positive,trust,2026-01-03
+4,2026-01-03,Twitter,US,Pricing,Subscription is too expensive for what it offers.,subscription is too expensive for what it offers,-0.25,negative,neutral,2026-01-03
+5,2026-01-04,Yelp,UK,Food,Amazing ambiance and friendly staff.,amazing ambiance and friendly staff,0.8,positive,joy,2026-01-04
+6,2026-01-04,Twitter,IN,Delivery,"Order arrived late again, really frustrated.",order arrived late again really frustrated,-0.6666666666666666,negative,anger,2026-01-04
+7,2026-01-05,Twitter,US,Product,UI looks great but app still crashes sometimes.,ui looks great but app still crashes sometimes,0.0,neutral,joy,2026-01-05
+8,2026-01-05,Yelp,UK,Service,"Not bad, average experience overall.",not bad average experience overall,-0.4,negative,sadness,2026-01-05
+9,2026-01-06,Twitter,US,Feature Request,Would be awesome to have dark mode and offline support.,would be awesome to have dark mode and offline support,0.2,positive,joy,2026-01-06
+10,2026-01-06,Twitter,IN,Pricing,"Price drop was a great surprise, happy customer now.",price drop was a great surprise happy customer now,0.4444444444444444,positive,joy,2026-01-06

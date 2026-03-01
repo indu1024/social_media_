@@ -1,0 +1,11 @@
+topic,region,sentiment_label,posts,avg_sentiment
+Customer Support,IN,positive,1,0.5
+Delivery,IN,negative,1,-0.6666666666666666
+Feature Request,US,positive,1,0.2
+Food,UK,positive,1,0.8
+Food,US,negative,1,-0.5
+Pricing,IN,positive,1,0.4444444444444444
+Pricing,US,negative,1,-0.25
+Product,US,neutral,1,0.0
+Product,US,positive,1,0.6666666666666666
+Service,UK,negative,1,-0.4
